@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "temporada": "2025/2026",
+    "competicion": "Primera División Extremeña - Grupo 1",
+    "jornada_actual": 8,
+    "actualizado": "2025-11-29"
+  },
+  "ultimos_resultados": [
+    {
+      "jornada": "J.1",
+      "fecha": "14/09/2025",
+      "local": "CF Piornal",
+      "visitante": "CP Torreorgaz",
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "campo": "Campo Piornal"
+    },
+    {
+      "jornada": "J.2",
+      "fecha": "21/09/2025",
+      "local": "CP Torreorgaz",
+      "visitante": "UP Plasencia",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "campo": "Municipal Virgen de la Soledad"
+    },
+    {
+      "jornada": "J.3",
+      "fecha": "28/09/2025",
+      "local": "CP Torreorgaz",
+      "visitante": "CF Trujillo",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "campo": "Municipal Virgen de la Soledad"
+    },
+    {
+      "jornada": "J.4",
+      "fecha": "05/10/2025",
+      "local": "Arroyo CP",
+      "visitante": "CP Torreorgaz",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "campo": "Campo Arroyo"
+    },
+    {
+      "jornada": "J.5",
+      "fecha": "19/10/2025",
+      "local": "CP Torreorgaz",
+      "visitante": "CP Malpartida",
+      "goles_local": 1,
+      "goles_visitante": 3,
+      "campo": "Municipal Virgen de la Soledad"
+    },
+    {
+      "jornada": "J.6",
+      "fecha": "26/10/2025",
+      "local": "CP Moraleja",
+      "visitante": "CP Torreorgaz",
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "campo": "Campo Moraleja"
+    },
+    {
+      "jornada": "J.7",
+      "fecha": "09/11/2025",
+      "local": "CP Torreorgaz",
+      "visitante": "C Plasencia",
+      "goles_local": 1,
+      "goles_visitante": 3,
+      "campo": "Municipal Virgen de la Soledad"
+    },
+    {
+      "jornada": "J.8",
+      "fecha": "15/11/2025",
+      "local": "CP Talayuela",
+      "visitante": "CP Torreorgaz",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "campo": "Campo Talayuela"
+    }
+  ],
+  "proximos_partidos": [
+    {
+      "jornada": "J.9",
+      "fecha": "23/11/2025",
+      "local": "CP Torreorgaz",
+      "visitante": "Torrejoncillo",
+      "campo": "Municipal Virgen de la Soledad",
+      "whatsapp": "https://wa.me/34600111222?text=Hola,%20quiero%20comprar%20entradas%20para%20el%20partido%20CP%20Torreorgaz%20vs%20Torrejoncillo%20del%2023/11/2025"
+    },
+    {
+      "jornada": "J.10",
+      "fecha": "30/11/2025",
+      "local": "CP Amanecer",
+      "visitante": "CP Torreorgaz",
+      "campo": "Campo Amanecer",
+      "whatsapp": ""
+    },
+    {
+      "jornada": "J.11",
+      "fecha": "14/12/2025",
+      "local": "CP Torreorgaz",
+      "visitante": "Moralo CP B",
+      "campo": "Municipal Virgen de la Soledad",
+      "whatsapp": "https://wa.me/34600111222?text=Hola,%20quiero%20comprar%20entradas%20para%20el%20partido%20CP%20Torreorgaz%20vs%20Moralo%20CP%20B%20del%2014/12/2025"
+    },
+    {
+      "jornada": "J.12",
+      "fecha": "11/01/2026",
+      "local": "CP Chinato",
+      "visitante": "CP Torreorgaz",
+      "campo": "Campo Chinato",
+      "whatsapp": ""
+    },
+    {
+      "jornada": "J.13",
+      "fecha": "18/01/2026",
+      "local": "CP Torreorgaz",
+      "visitante": "CP Cabezuela",
+      "campo": "Municipal Virgen de la Soledad",
+      "whatsapp": "https://wa.me/34600111222?text=Hola,%20quiero%20comprar%20entradas%20para%20el%20partido%20CP%20Torreorgaz%20vs%20CP%20Cabezuela%20del%2018/01/2026"
+    }
+  ],
+  "clasificacion": [
+    { "pos": 1, "equipo": "UP Plasencia",  "pts": 20, "pj": 8, "g": 6, "e": 2, "p": 0, "gf": "-", "gc": "-" },
+    { "pos": 2, "equipo": "C Plasencia",   "pts": 17, "pj": 8, "g": 5, "e": 2, "p": 1, "gf": "-", "gc": "-" },
+    { "pos": 3, "equipo": "CP Chinato",    "pts": 16, "pj": 8, "g": 5, "e": 1, "p": 2, "gf": "-", "gc": "-" },
+    { "pos": 4, "equipo": "CF Trujillo",   "pts": 14, "pj": 8, "g": 4, "e": 2, "p": 2, "gf": "-", "gc": "-" },
+    { "pos": 5, "equipo": "CP Malpartida", "pts": 14, "pj": 8, "g": 4, "e": 2, "p": 2, "gf": "-", "gc": "-" },
+    { "pos": 6, "equipo": "CP Cabezuela",  "pts": 14, "pj": 8, "g": 4, "e": 2, "p": 2, "gf": "-", "gc": "-" },
+    { "pos": 7, "equipo": "CP Moraleja",   "pts": 11, "pj": 8, "g": 3, "e": 2, "p": 3, "gf": "-", "gc": "-" },
+    { "pos": 8, "equipo": "CP Talayuela",  "pts": 10, "pj": 8, "g": 3, "e": 1, "p": 4, "gf": "-", "gc": "-" },
+    { "pos": 9, "equipo": "Arroyo CP",     "pts": 9,  "pj": 8, "g": 2, "e": 3, "p": 3, "gf": "-", "gc": "-" },
+    { "pos": 10,"equipo": "CF Piornal",    "pts": 9,  "pj": 8, "g": 3, "e": 0, "p": 5, "gf": "-", "gc": "-" },
+    { "pos": 11,"equipo": "CP Amanecer",   "pts": 7,  "pj": 8, "g": 2, "e": 1, "p": 5, "gf": "-", "gc": "-" },
+    { "pos": 12,"equipo": "Moralo CP B",   "pts": 5,  "pj": 8, "g": 1, "e": 2, "p": 5, "gf": "-", "gc": "-" },
+    { "pos": 13,"equipo": "CP Torreorgaz", "pts": 4,  "pj": 8, "g": 0, "e": 4, "p": 4, "gf": "6", "gc": "12" },
+    { "pos": 14,"equipo": "Torrejoncillo", "pts": 2,  "pj": 8, "g": 0, "e": 2, "p": 6, "gf": "-", "gc": "-" }
+  ]
+}

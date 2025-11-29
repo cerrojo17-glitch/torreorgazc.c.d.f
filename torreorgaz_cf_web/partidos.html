@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Partidos - C.D.F. Torreorgaz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="header">
+    <div class="header-top">
+        <div class="logo-club">
+            <img src="imagenes/escudo_torreorgaz.jpg.jpeg" alt="Escudo C.D.F. Torreorgaz">
+            <div class="logo-texto">
+                <h1>C.D.F. TORREORGAZ</h1>
+                <span>Web oficial · Primera División Extremeña</span>
+            </div>
+        </div>
+        <div class="header-info">
+            <span>Municipal Virgen de la Soledad (Torreorgaz)</span>
+            <span>Entrenos: Martes, Jueves y Viernes · 20:30h</span>
+        </div>
+    </div>
+    <nav class="nav">
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="partidos.html" class="activo">Partidos</a></li>
+            <li><a href="plantilla.html">Plantilla</a></li>
+            <li><a href="historia.html">Historia y Palmarés</a></li>
+            <li><a href="cantera.html">Cantera</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main">
+    <section class="seccion">
+        <div class="seccion-titulo">
+            <h3>Calendario y resultados</h3>
+            <p>Partidos del C.P. Torreorgaz en Primera División Extremeña - Grupo 1 · Temporada 2025/2026</p>
+        </div>
+
+        <h4 class="subtitulo-bloque">Últimos resultados</h4>
+        <div class="tabla-clasificacion-wrapper">
+            <table class="tabla-partidos">
+                <thead>
+                    <tr>
+                        <th>Jornada</th>
+                        <th>Fecha</th>
+                        <th>Local</th>
+                        <th>Resultado</th>
+                        <th>Visitante</th>
+                        <th>Campo</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody-ultimos-resultados">
+                    <!-- Se rellena dinámicamente desde datos/partidos.json -->
+                </tbody>
+            </table>
+        </div>
+
+        <h4 class="subtitulo-bloque" style="margin-top:18px;">Próximos partidos</h4>
+        <div class="tabla-clasificacion-wrapper">
+            <table class="tabla-partidos">
+                <thead>
+                    <tr>
+                        <th>Jornada</th>
+                        <th>Fecha</th>
+                        <th>Local</th>
+                        <th>Visitante</th>
+                        <th>Campo</th>
+                        <th>Entradas</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody-proximos-partidos">
+                    <!-- Se rellena dinámicamente desde datos/partidos.json -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- CLASIFICACIÓN COMPLETA -->
+    <section class="seccion seccion-clasificacion">
+        <div class="seccion-titulo">
+            <h3>Clasificación Primera División Extremeña - Grupo 1</h3>
+            <p>Temporada 2025/2026 · Actualizada tras Jornada 8</p>
+        </div>
+        <div class="tabla-clasificacion-wrapper">
+            <table class="tabla-clasificacion">
+                <thead>
+                    <tr>
+                        <th>Pos</th>
+                        <th>Equipo</th>
+                        <th>Pts</th>
+                        <th>PJ</th>
+                        <th>G</th>
+                        <th>E</th>
+                        <th>P</th>
+                        <th>GF</th>
+                        <th>GC</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody-clasificacion">
+                    <!-- Se rellena dinámicamente desde datos/partidos.json -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-bloque">
+            <h4>C.D.F. Torreorgaz</h4>
+            <p>
+                Club de fútbol de Torreorgaz (Cáceres), con sus colores verde y blanco, disputando
+                la Primera División Extremeña y apostando por la cantera local.
+            </p>
+        </div>
+        <div class="footer-bloque">
+            <h4>Secciones</h4>
+            <ul>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="partidos.html">Partidos</a></li>
+                <li><a href="cantera.html">Cantera</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+            </ul>
+        </div>
+        <div class="footer-bloque">
+            <h4>Contacto</h4>
+            <p>Municipal Virgen de la Soledad<br>Torreorgaz (Cáceres)</p>
+            <p>Email: cdftorreorgazsala@gmail.com</p>
+            <p>WhatsApp tienda/entradas: +34 600 111 222</p>
+        </div>
+    </div>
+    <div class="footer-copy">
+        &copy; 2025 C.D.F. Torreorgaz. Web no oficial de práctica académica.
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

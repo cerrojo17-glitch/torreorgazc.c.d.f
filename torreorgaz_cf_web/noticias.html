@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Noticias - C.D.F. Torreorgaz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="header">
+    <div class="header-top">
+        <div class="logo-club">
+            <img src="imagenes/escudo_torreorgaz.jpg.jpeg" alt="Escudo C.D.F. Torreorgaz">
+            <div class="logo-texto">
+                <h1>C.D.F. TORREORGAZ</h1>
+                <span>Web oficial · Primera División Extremeña</span>
+            </div>
+        </div>
+    </div>
+    <nav class="nav">
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="noticias.html" class="activo">Noticias</a></li>
+            <li><a href="partidos.html">Partidos</a></li>
+            <li><a href="plantilla.html">Plantilla</a></li>
+            <li><a href="historia.html">Historia y Palmarés</a></li>
+            <li><a href="cantera.html">Cantera</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main">
+    <!-- CABECERA NOTICIAS -->
+    <section class="seccion seccion-noticias-header">
+        <div class="seccion-titulo">
+            <h3>Noticias del C.D.F. Torreorgaz</h3>
+            <p>Todas las novedades del primer equipo y la cantera verde y blanca</p>
+        </div>
+        <div class="filtros-noticias">
+            <button class="filtro-btn activo" data-categoria="todas">Todas</button>
+            <button class="filtro-btn" data-categoria="primer-equipo">Primer Equipo</button>
+            <button class="filtro-btn" data-categoria="cantera">Cantera</button>
+            <button class="filtro-btn" data-categoria="club">Club</button>
+        </div>
+    </section>
+
+    <!-- NOTICIAS DESTACADAS -->
+    <section class="seccion">
+        <div class="seccion-titulo">
+            <h3>Noticias destacadas</h3>
+        </div>
+        <div class="grid-noticias-destacadas">
+            <article class="noticia-destacada" data-categoria="primer-equipo">
+                <div class="noticia-imagen">
+                    <img src="https://placehold.co/800x500/1a7a3e/ffffff?text=Victoria+ante+Arroyo" alt="Victoria ante Arroyo">
+                    <span class="noticia-categoria">Primer Equipo</span>
+                </div>
+                <div class="noticia-contenido">
+                    <span class="noticia-fecha">📅 16 de noviembre, 2024</span>
+                    <h4>¡Gran victoria ante el Arroyo de la Luz!</h4>
+                    <p>
+                        El C.D.F. Torreorgaz consiguió una importante victoria por 3-1 ante el Arroyo de la Luz 
+                        en el Municipal Virgen de la Soledad. Los goles de Adrián, Sergio y Dani sentenciaron 
+                        un partido muy disputado que mantiene al equipo en la zona media de la tabla.
+                    </p>
+                    <a href="#" class="btn btn-secundario">Leer más</a>
+                </div>
+            </article>
+
+            <article class="noticia-destacada" data-categoria="cantera">
+                <div class="noticia-imagen">
+                    <img src="https://placehold.co/800x500/1a7a3e/ffffff?text=Cantera+en+marcha" alt="Cantera en marcha">
+                    <span class="noticia-categoria">Cantera</span>
+                </div>
+                <div class="noticia-contenido">
+                    <span class="noticia-fecha">📅 10 de noviembre, 2024</span>
+                    <h4>La cantera verde y blanca arranca con fuerza</h4>
+                    <p>
+                        Los equipos de base del C.D.F. Torreorgaz han comenzado la temporada con muy buenas 
+                        sensaciones. El Alevín A suma sus primeros puntos en la Primera División Extremeña F8, 
+                        mientras que los equipos Benjamín y Prebenjamín muestran una gran progresión.
+                    </p>
+                    <a href="#" class="btn btn-secundario">Leer más</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- TODAS LAS NOTICIAS -->
+    <section class="seccion">
+        <div class="seccion-titulo">
+            <h3>Todas las noticias</h3>
+        </div>
+        <div class="grid-noticias">
+            <!-- Noticia 1 -->
+            <article class="noticia-card" data-categoria="primer-equipo">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Entrenamiento" alt="Entrenamiento">
+                    <span class="noticia-card-categoria">Primer Equipo</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 5 de noviembre, 2024</span>
+                    <h4>Preparando el próximo partido ante el Coria</h4>
+                    <p>
+                        El equipo se prepara intensamente para el próximo encuentro ante el Coria C.F., 
+                        líder de la clasificación. El míster trabaja la táctica defensiva para frenar 
+                        al equipo más goleador de la categoría.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Noticia 2 -->
+            <article class="noticia-card" data-categoria="club">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Colaboradores" alt="Nuevos colaboradores">
+                    <span class="noticia-card-categoria">Club</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 1 de noviembre, 2024</span>
+                    <h4>Nuevos patrocinadores se suman al proyecto</h4>
+                    <p>
+                        El C.D.F. Torreorgaz da la bienvenida a nuevos colaboradores que apoyan el proyecto 
+                        deportivo del club. Empresas locales de Torreorgaz y Cáceres confían en el equipo 
+                        verde y blanco para esta temporada.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Noticia 3 -->
+            <article class="noticia-card" data-categoria="primer-equipo">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Derrota+Coria" alt="Derrota ante Coria">
+                    <span class="noticia-card-categoria">Primer Equipo</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 27 de octubre, 2024</span>
+                    <h4>Derrota ante el líder Coria (0-2)</h4>
+                    <p>
+                        El C.D.F. Torreorgaz cayó derrotado ante el Coria C.F. por 0-2 en un partido 
+                        muy disputado. A pesar del resultado, el equipo mostró una gran actitud y 
+                        competitividad ante el líder de la categoría.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Noticia 4 -->
+            <article class="noticia-card" data-categoria="cantera">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Alevin+A" alt="Alevín A">
+                    <span class="noticia-card-categoria">Cantera</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 20 de octubre, 2024</span>
+                    <h4>El Alevín A suma su primera victoria</h4>
+                    <p>
+                        Gran partido del equipo Alevín A que consiguió su primera victoria de la temporada 
+                        ante el Montánchez por 4-2. Los jóvenes jugadores verdes y blancos demostraron 
+                        su calidad y trabajo en equipo.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Noticia 5 -->
+            <article class="noticia-card" data-categoria="club">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Tienda+Online" alt="Tienda online">
+                    <span class="noticia-card-categoria">Club</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 15 de octubre, 2024</span>
+                    <h4>Ya disponible la tienda online del club</h4>
+                    <p>
+                        El C.D.F. Torreorgaz estrena tienda online donde los aficionados pueden adquirir 
+                        la equipación oficial, merchandising y entradas para los partidos. Pedidos 
+                        fáciles y rápidos a través de WhatsApp.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Noticia 6 -->
+            <article class="noticia-card" data-categoria="primer-equipo">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Inicio+Temporada" alt="Inicio de temporada">
+                    <span class="noticia-card-categoria">Primer Equipo</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 8 de octubre, 2024</span>
+                    <h4>Arranca la temporada 2024/2025</h4>
+                    <p>
+                        El C.D.F. Torreorgaz inicia una nueva temporada en la Primera División Extremeña 
+                        con ilusión y ambición. El objetivo es consolidarse en la categoría y seguir 
+                        creciendo como club.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Noticia 7 -->
+            <article class="noticia-card" data-categoria="cantera">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Inscripciones+Abiertas" alt="Inscripciones">
+                    <span class="noticia-card-categoria">Cantera</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 1 de octubre, 2024</span>
+                    <h4>Abiertas las inscripciones para la cantera</h4>
+                    <p>
+                        El C.D.F. Torreorgaz abre el plazo de inscripciones para todos los equipos de 
+                        cantera. Desde Prebenjamín hasta Juvenil, el club busca nuevos talentos que 
+                        quieran formar parte de la familia verde y blanca.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Noticia 8 -->
+            <article class="noticia-card" data-categoria="club">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Mejoras+Campo" alt="Mejoras en el campo">
+                    <span class="noticia-card-categoria">Club</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 25 de septiembre, 2024</span>
+                    <h4>Mejoras en el Municipal Virgen de la Soledad</h4>
+                    <p>
+                        El Ayuntamiento de Torreorgaz ha realizado importantes mejoras en el campo 
+                        municipal, incluyendo renovación del césped, vestuarios y gradas. El club 
+                        agradece el apoyo institucional para seguir creciendo.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Noticia 9 -->
+            <article class="noticia-card" data-categoria="primer-equipo">
+                <div class="noticia-card-imagen">
+                    <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Fichajes" alt="Fichajes">
+                    <span class="noticia-card-categoria">Primer Equipo</span>
+                </div>
+                <div class="noticia-card-contenido">
+                    <span class="noticia-fecha">📅 15 de septiembre, 2024</span>
+                    <h4>Nuevas incorporaciones para reforzar la plantilla</h4>
+                    <p>
+                        El C.D.F. Torreorgaz ha cerrado varias incorporaciones para reforzar la plantilla 
+                        de cara a la nueva temporada. Jugadores con experiencia en la categoría que 
+                        aportarán calidad y competitividad al equipo.
+                    </p>
+                    <a href="#" class="enlace-verde">Leer más →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- PAGINACIÓN -->
+    <section class="seccion">
+        <div class="paginacion">
+            <button class="paginacion-btn" disabled>← Anterior</button>
+            <span class="paginacion-info">Página 1 de 1</span>
+            <button class="paginacion-btn" disabled>Siguiente →</button>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-bloque">
+            <h4>C.D.F. Torreorgaz</h4>
+            <p>
+                Club de fútbol de Torreorgaz (Cáceres), con sus colores verde y blanco, disputando
+                la Primera División Extremeña y apostando por la cantera local.
+            </p>
+        </div>
+        <div class="footer-bloque">
+            <h4>Secciones</h4>
+            <ul>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="partidos.html">Partidos</a></li>
+                <li><a href="cantera.html">Cantera</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+            </ul>
+        </div>
+        <div class="footer-bloque">
+            <h4>Contacto</h4>
+            <p>Municipal Virgen de la Soledad<br>Torreorgaz (Cáceres)</p>
+            <p>Email: cdftorreorgazsala@gmail.com</p>
+            <p>WhatsApp tienda/entradas: +34 600 111 222</p>
+        </div>
+    </div>
+    <div class="footer-copy">
+        &copy; 2025 C.D.F. Torreorgaz. Web no oficial de práctica académica.
+    </div>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/noticias.js"></script>
+</body>
+</html>

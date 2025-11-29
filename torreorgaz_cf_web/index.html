@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>C.D.F. Torreorgaz - Web Oficial</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="header">
+    <div class="header-top">
+        <div class="logo-club">
+            <img src="imagenes/escudo_torreorgaz.jpg.jpeg" alt="Escudo C.D.F. Torreorgaz">
+            <div class="logo-texto">
+                <h1>C.D.F. TORREORGAZ</h1>
+                <span>Web oficial · Primera División Extremeña</span>
+            </div>
+        </div>
+    </div>
+    <nav class="nav">
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="activo">Inicio</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="partidos.html">Partidos</a></li>
+            <li><a href="plantilla.html">Plantilla</a></li>
+            <li><a href="historia.html">Historia y Palmarés</a></li>
+            <li><a href="cantera.html">Cantera</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main">
+    <!-- ÚLTIMOS RESULTADOS Y PRÓXIMO PARTIDO -->
+    <!-- SECCIÓN RESULTADOS -->
+<section class="seccion seccion-resultados">
+    <div class="seccion-titulo">
+        <h3>Resultados Primera División Extremeña - Grupo ALMA #0</h3>
+        <p>Resumen de la temporada 2025/2026 del C.D.F. Torreorgaz en la Primera División Extremeña.</p>
+    </div>
+
+    <div class="grid-resultados">
+
+        <!-- ÚLTIMO PARTIDO (Jornada 9) -->
+        <article class="resultado-card resultado-victoria">
+            <div class="resultado-etiqueta">Último partido - Jornada 9</div>
+
+            <div class="resultado-info">
+                <!-- Equipo local -->
+                <div class="equipo">
+                    <img src="imagenes/escudo_torreorgaz.jpg.jpeg" alt="C.D.F. Torreorgaz">
+                    <span>C.D.F. Torreorgaz</span>
+                </div>
+
+                <!-- Marcador -->
+                <div class="resultado-marcador">
+                    <div class="marcador">6 - 1</div>
+                    <div class="resultado-fecha">23 de noviembre de 2025 · Municipal Virgen de la Soledad</div>
+                </div>
+
+                <!-- Equipo visitante -->
+                <div class="equipo">
+                    <img src="imagenes/equipos/torrejoncillo.png" alt="Torrejoncillo">
+                    <span>Torrejoncillo</span>
+                </div>
+            </div>
+
+            <p style="text-align:center; font-size:0.9rem; margin-top:8px;">
+                Gran victoria del Torreorgaz para seguir escalando posiciones en la tabla.
+            </p>
+        </article>
+
+        <!-- PRÓXIMO PARTIDO (Jornada 10) -->
+        <article class="resultado-card resultado-proximo">
+            <div class="resultado-etiqueta">Próximo partido - Jornada 10</div>
+
+            <div class="resultado-info">
+                <!-- Equipo local -->
+                <div class="equipo">
+                    <img src="imagenes/equipos/amanecer.png" alt="CP Amanecer">
+                    <span>CP Amanecer</span>
+                </div>
+
+                <!-- VS y fecha -->
+                <div class="resultado-marcador">
+                    <div class="marcador-vs">VS</div>
+                    <div class="resultado-fecha">
+                        Domingo, 30 de noviembre de 2025 · 16:15 h<br>
+                        Campo del CP Amanecer
+                    </div>
+                </div>
+
+                <!-- Equipo visitante -->
+                <div class="equipo">
+                    <img src="imagenes/escudo_torreorgaz.jpg.jpeg" alt="C.D.F. Torreorgaz">
+                    <span>C.D.F. Torreorgaz</span>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:10px;">
+                <a class="btn btn-primario btn-small"
+                   href="https://www.siguetuliga.com/equipo/cp-torreorgaz"
+                   target="_blank" rel="noopener noreferrer">
+                    Ver todos los partidos en Siguetuliga
+                </a>
+            </div>
+        </article>
+
+    </div>
+</section>
+    <!-- GRID PRINCIPAL: slider noticias + accesos -->
+    <section class="seccion seccion-grid">
+        <div class="seccion-titulo">
+            <h3>Actualidad del club</h3>
+            <p>Noticias, resultados y accesos rápidos para seguir al C.D.F. Torreorgaz.</p>
+        </div>
+
+        <div class="grid-principal">
+            <!-- Slider de noticias con 4 fotos (placeholders) -->
+            <div class="bloque bloque-noticias">
+                <h4>Últimas noticias</h4>
+                <div class="slider-fotos" id="sliderFotos">
+                    <article class="slide-foto activa">
+                        <div class="slide-imagen" style="background-image: url('imagenes/grupo2.jpeg');"></div>
+                        <div class="slide-contenido">
+                            <span class="noticia-fecha">15 · Nov · 2025</span>
+                            <h5>Victoria importante en el Municipal Virgen de la Soledad</h5>
+                            <p>El C.D.F. Torreorgaz se impone 6-1 en un partido clave para seguir escalando posiciones en la Primera División Extremeña.</p>
+                            <a href="noticias.html" class="enlace-mas">Leer crónica completa</a>
+                        </div>
+                    </article>
+
+                    <article class="slide-foto">
+                        <div class="slide-imagen" style="background-image: url('imagenes/camiseta_torreorgaz.jpg.png');"></div>
+                        <div class="slide-contenido">
+                            <span class="noticia-fecha">10 · Nov · 2025</span>
+                            <h5>Presentación de la nueva equipación verde y blanca</h5>
+                            <p>El club presenta su nueva indumentaria oficial respetando los colores tradicionales verde y blanco del C.D.F. Torreorgaz.</p>
+                            <a href="noticias.html" class="enlace-mas">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="slide-foto">
+                        <div class="slide-imagen" style="background-image: url('imagenes/cantera.jpeg');"></div>
+                        <div class="slide-contenido">
+                            <span class="noticia-fecha">05 · Nov · 2025</span>
+                            <h5>La cantera del C.D.F. Torreorgaz brilla en la jornada</h5>
+                            <p>Los equipos de base firman una gran jornada, demostrando el futuro y el trabajo de formación del club.</p>
+                            <a href="cantera.html" class="enlace-mas">Noticias de cantera</a>
+                        </div>
+                    </article>
+
+                    <article class="slide-foto">
+                        <div class="slide-imagen" style="background-image: url('imagenes/portero.jpeg');"></div>
+                        <div class="slide-contenido">
+                            <span class="noticia-fecha">01 · Nov · 2025</span>
+                            <h5>La afición llena el Municipal Virgen de la Soledad</h5>
+                            <p>Gran ambiente en las gradas, con un Municipal teñido de verde y blanco apoyando al equipo durante los 90 minutos.</p>
+                            <a href="galeria.html" class="enlace-mas">Ver galería</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="slider-controles">
+                    <button id="prevFoto" aria-label="Foto anterior">&#10094;</button>
+                    <button id="nextFoto" aria-label="Siguiente foto">&#10095;</button>
+                </div>
+            </div>
+
+            <!-- Accesos rápidos -->
+            <div class="bloque bloque-accesos">
+                <div class="acceso-card partidos">
+                    <h4>Calendario y resultados</h4>
+                    <p>Consulta jornadas, resultados y próximos partidos del C.D.F. Torreorgaz.</p>
+                    <a href="partidos.html" class="btn btn-blanco">Ver partidos</a>
+                </div>
+
+                <div class="acceso-card tienda">
+                    <h4>Tienda del club</h4>
+                    <p>Camisetas oficiales, bufandas y más productos verdes y blancos.</p>
+                    <a href="tienda.html" class="btn btn-blanco">Ir a la tienda</a>
+                </div>
+
+                <div class="acceso-card cantera">
+                    <h4>Cantera</h4>
+                    <p>Equipos de base, resultados, noticias y formulario de inscripción.</p>
+                    <a href="cantera.html" class="btn btn-blanco">Ver cantera</a>
+                </div>
+
+                <div class="acceso-card contacto">
+                    <h4>Ubicación y contacto</h4>
+                    <p>Cómo llegar al Municipal Virgen de la Soledad y contactar con el club.</p>
+                    <a href="contacto.html" class="btn btn-blanco">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN MINI CLASIFICACIÓN (datos reales) -->
+<section class="seccion seccion-clasificacion">
+    <div class="seccion-titulo">
+        <h3>Clasificación Primera División Extremeña - Grupo ALMA #0</h3>
+        <p>Posición del C.P. Torreorgaz tras Jornada 9 · Temporada 2025/2026</p>
+    </div>
+    <div class="tabla-clasificacion-wrapper">
+        <table class="tabla-clasificacion">
+            <thead>
+                <tr>
+                    <th>Pos</th>
+                    <th>Equipo</th>
+                    <th>Pts</th>
+                    <th>PJ</th>
+                    <th>G</th>
+                    <th>E</th>
+                    <th>P</th>
+                    <th>GF</th>
+                    <th>GC</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>UP Plasencia</td>
+                    <td>20</td>
+                    <td>9</td>
+                    <td>6</td>
+                    <td>2</td>
+                    <td>1</td>
+                    <td>20</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>CP Chinato</td>
+                    <td>19</td>
+                    <td>9</td>
+                    <td>6</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>19</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>C Plasencia</td>
+                    <td>18</td>
+                    <td>9</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>17</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>CF Trujillo</td>
+                    <td>17</td>
+                    <td>9</td>
+                    <td>4</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>17</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>CP Malpartida</td>
+                    <td>17</td>
+                    <td>9</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>12</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>...</td>
+                    <td colspan="8" style="text-align:center; color:#999;">Ver clasificación completa</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>Moralo CP B</td>
+                    <td>9</td>
+                    <td>10</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>5</td>
+                    <td>19</td>
+                    <td>19</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>CF Piornal</td>
+                    <td>9</td>
+                    <td>10</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>5</td>
+                    <td>6</td>
+                    <td>21</td>
+                </tr>
+                <tr class="fila-torreorgaz">
+                    <td>13</td>
+                    <td>CP Torreorgaz</td>
+                    <td>7</td>
+                    <td>9</td>
+                    <td>1</td>
+                    <td>4</td>
+                    <td>4</td>
+                    <td>11</td>
+                    <td>13</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>Torrejoncillo</td>
+                    <td>2</td>
+                    <td>9</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>7</td>
+                    <td>5</td>
+                    <td>28</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p style="margin-top:8px; text-align:center;">
+        <a href="partidos.html" class="enlace-mas">Ver clasificación completa y calendario</a>
+    </p>
+</section>
+
+    <!-- SECCIÓN PLANTILLA DESTACADA -->
+    <section class="seccion seccion-plantilla">
+        <div class="seccion-titulo">
+            <h3>Jugadores destacados</h3>
+            <p>Algunos de los protagonistas del C.D.F. Torreorgaz.</p>
+        </div>
+
+        <div class="grid-jugadores">
+            <article class="jugador-card">
+                <div class="jugador-foto placeholder-foto">9</div>
+                <div class="jugador-info">
+                    <h4>DOMINGUEZ ROMERO,ANTONIO JOSE</h4>
+                    <span class="jugador-posicion">Delantero</span>
+                    <span class="jugador-detalle">Jugador importante en la faceta goleadora.</span>
+                </div>
+            </article>
+
+            <article class="jugador-card">
+                <div class="jugador-foto placeholder-foto">1</div>
+                <div class="jugador-info">
+                    <h4>CERRUDO NEVADO, ANTONIO ALBERTO</h4>
+                    <span class="jugador-posicion">Portero</span>
+                    <span class="jugador-detalle">Seguridad bajo palos en el Municipal.</span>
+                </div>
+            </article>
+
+            <article class="jugador-card">
+                <div class="jugador-foto placeholder-foto">6</div>
+                <div class="jugador-info">
+                    <h4>FERNANDEZ CERRATO, MIGUEL</h4>
+                    <span class="jugador-posicion">Centrocampista</span>
+                    <span class="jugador-detalle">Equilibrio entre defensa y ataque.</span>
+                </div>
+            </article>
+
+            <article class="jugador-card">
+                <div class="jugador-foto placeholder-foto">4</div>
+                <div class="jugador-info">
+                    <h4>TORRES GRANDE, IVAN</h4>
+                    <span class="jugador-posicion">Defensa</span>
+                    <span class="jugador-detalle">Referencia defensiva del equipo.</span>
+                </div>
+            </article>
+        </div>
+    </section>
+<!-- SECCIÓN COLABORADORES INICIO -->
+<section class="seccion seccion-colaboradores-home">
+    <div class="seccion-titulo">
+        <h3>Nuestros Colaboradores</h3>
+        <p>Gracias al apoyo de estas empresas, el C.D.F. Torreorgaz sigue creciendo cada temporada.</p>
+    </div>
+
+    <div class="grid-colaboradores-home">
+        <!-- Colaborador 1 -->
+        <article class="colaborador-card colaborador-con-imagen">
+            <div class="colaborador-logo">
+                <img src="imagenes/gm.jpeg" alt="GRUPO MANZANO">
+            </div>
+            <div class="colaborador-info">
+                <h4>GRUPO MANZANO</h4>
+                <p>Patrocinador principal del club.</p>
+            </div>
+        </article>
+
+        <!-- Colaborador 2 -->
+        <article class="colaborador-card colaborador-con-imagen">
+            <div class="colaborador-logo">
+                <img src="imagenes/meson pepe.jpeg" alt="MESON PEPE">
+            </div>
+            <div class="colaborador-info">
+                <h4>MESON PEPE</h4>
+                <p>Empresa local comprometida con el deporte base.</p>
+            </div>
+        </article>
+
+        <!-- Colaborador 3 -->
+        <article class="colaborador-card colaborador-con-imagen">
+            <div class="colaborador-logo">
+                <img src="imagenes/extremadura.jpeg" alt="BAR EXTREMADURA">
+            </div>
+            <div class="colaborador-info">
+                <h4>BAR EXTREMADURA</h4>
+                <p>Apoyo fundamental en la temporada actual.</p>
+            </div>
+        </article>
+
+        <!-- Colaborador 4 -->
+        <article class="colaborador-card colaborador-con-imagen">
+            <div class="colaborador-logo">
+                <img src="imagenes/bar leon.jpeg" alt="BAR LEON">
+            </div>
+            <div class="colaborador-info">
+                <h4>BAR LEON</h4>
+                <p>Colaborador oficial de la cantera.</p>
+            </div>
+        </article>
+
+        <!-- Colaborador 5 -->
+        <article class="colaborador-card colaborador-con-imagen">
+            <div class="colaborador-logo">
+                <img src="imagenes/ayuntamiento.jpeg" alt="AYUNTAMIENTO TORREORGAZ">
+            </div>
+            <div class="colaborador-info">
+                <h4>AYUNTAMIENTOTORREORGAZ</h4>
+                <p>Partner en eventos y actividades del club.</p>
+            </div>
+        </article>
+    </div>
+</section>
+    <!-- CTA FINAL -->
+    <section class="seccion seccion-cta">
+        <div class="cta-contenido">
+            <div>
+                <h3>Haz que el verde y blanco se sienta en la grada</h3>
+                <p>Acompaña al C.D.F. Torreorgaz en cada partido de la Primera División Extremeña. Compra tus entradas por WhatsApp y viste los colores del club.</p>
+            </div>
+            <div class="cta-botones">
+                <a href="partidos.html" class="btn btn-primario">Ver calendario</a>
+                <a href="https://wa.me/34600111222?text=Hola,%20quiero%20informacion%20sobre%20entradas%20y%20abonos%20del%20C.D.F.%20Torreorgaz" class="btn btn-secundario" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-bloque">
+            <h4>C.D.F. Torreorgaz</h4>
+            <p>Club de fútbol de Torreorgaz (Cáceres), con sus colores verde y blanco, disputando la Primera División Extremeña y apostando por la cantera local.</p>
+        </div>
+        <div class="footer-bloque">
+            <h4>Secciones</h4>
+            <ul>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="partidos.html">Partidos</a></li>
+                <li><a href="cantera.html">Cantera</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+            </ul>
+        </div>
+        <div class="footer-bloque">
+            <h4>Contacto</h4>
+            <p>Municipal Virgen de la Soledad<br>Torreorgaz (Cáceres)</p>
+            <p>Email: cdftorreorgazsala@gmail.com</p>
+            <p>WhatsApp tienda/entradas: +34 600 111 222</p>
+        </div>
+    </div>
+    <div class="footer-copy">
+        &copy; 2025 C.D.F. Torreorgaz. Web no oficial de práctica académica.
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

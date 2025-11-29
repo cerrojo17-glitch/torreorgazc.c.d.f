@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería - C.D.F. Torreorgaz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="header">
+    <div class="header-top">
+        <div class="logo-club">
+            <img src="imagenes/escudo/escudo.png" alt="Escudo C.D.F. Torreorgaz">
+            <div class="logo-texto">
+                <h1>C.D.F. TORREORGAZ</h1>
+                <span>Web oficial · Primera División Extremeña</span>
+            </div>
+        </div>
+        <div class="header-info">
+            <span>Municipal Virgen de la Soledad (Torreorgaz)</span>
+            <span>Entrenos: Martes, Jueves y Viernes · 20:30h</span>
+        </div>
+    </div>
+    <nav class="nav">
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="partidos.html">Partidos</a></li>
+            <li><a href="plantilla.html">Plantilla</a></li>
+            <li><a href="cantera.html">Cantera</a></li>
+            <li><a href="galeria.html" class="activo">Galería</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="colaboradores.html">Colaboradores</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main">
+    <!-- CABECERA GALERÍA -->
+    <section class="seccion seccion-galeria-header">
+        <div class="seccion-titulo">
+            <h3>Galería de fotos</h3>
+            <p>Los mejores momentos del C.D.F. Torreorgaz en imágenes</p>
+        </div>
+        <div class="filtros-galeria">
+            <button class="filtro-btn activo" data-album="todos">Todos</button>
+            <button class="filtro-btn" data-album="partidos">Partidos</button>
+            <button class="filtro-btn" data-album="entrenamientos">Entrenamientos</button>
+            <button class="filtro-btn" data-album="cantera">Cantera</button>
+            <button class="filtro-btn" data-album="eventos">Eventos</button>
+        </div>
+    </section>
+
+    <!-- ÁLBUM: PARTIDOS -->
+    <section class="seccion">
+        <div class="seccion-titulo">
+            <h3>⚽ Partidos del primer equipo</h3>
+            <p>Temporada 2024/2025</p>
+        </div>
+        <div class="grid-galeria">
+            <div class="galeria-item" data-album="partidos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Victoria+vs+Arroyo" alt="Victoria vs Arroyo">
+                <div class="galeria-overlay">
+                    <h4>Victoria ante Arroyo (3-1)</h4>
+                    <span>16 de noviembre, 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="partidos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Gol+de+Adrian" alt="Gol de Adrián">
+                <div class="galeria-overlay">
+                    <h4>Gol de Adrián</h4>
+                    <span>16 de noviembre, 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="partidos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Celebracion+Equipo" alt="Celebración del equipo">
+                <div class="galeria-overlay">
+                    <h4>Celebración del equipo</h4>
+                    <span>16 de noviembre, 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="partidos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Partido+vs+Coria" alt="Partido vs Coria">
+                <div class="galeria-overlay">
+                    <h4>Partido ante Coria C.F.</h4>
+                    <span>27 de octubre, 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="partidos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Defensa+Solida" alt="Defensa sólida">
+                <div class="galeria-overlay">
+                    <h4>Defensa sólida</h4>
+                    <span>27 de octubre, 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="partidos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Aficion+Verde" alt="Afición verde">
+                <div class="galeria-overlay">
+                    <h4>Afición verde y blanca</h4>
+                    <span>27 de octubre, 2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁLBUM: ENTRENAMIENTOS -->
+    <section class="seccion">
+        <div class="seccion-titulo">
+            <h3>🏃 Entrenamientos</h3>
+            <p>Preparación y trabajo diario</p>
+        </div>
+        <div class="grid-galeria">
+            <div class="galeria-item" data-album="entrenamientos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Entrenamiento+Tactico" alt="Entrenamiento táctico">
+                <div class="galeria-overlay">
+                    <h4>Entrenamiento táctico</h4>
+                    <span>Noviembre 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="entrenamientos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Trabajo+Fisico" alt="Trabajo físico">
+                <div class="galeria-overlay">
+                    <h4>Trabajo físico</h4>
+                    <span>Noviembre 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="entrenamientos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Rondos" alt="Rondos">
+                <div class="galeria-overlay">
+                    <h4>Rondos de posesión</h4>
+                    <span>Octubre 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="entrenamientos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Porteros" alt="Entrenamiento porteros">
+                <div class="galeria-overlay">
+                    <h4>Entrenamiento de porteros</h4>
+                    <span>Octubre 2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁLBUM: CANTERA -->
+    <section class="seccion">
+        <div class="seccion-titulo">
+            <h3>👶 Cantera verde y blanca</h3>
+            <p>Nuestros equipos de base</p>
+        </div>
+        <div class="grid-galeria">
+            <div class="galeria-item" data-album="cantera">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Alevin+A" alt="Alevín A">
+                <div class="galeria-overlay">
+                    <h4>Equipo Alevín A</h4>
+                    <span>Temporada 2024/2025</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="cantera">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Benjamin+A" alt="Benjamín A">
+                <div class="galeria-overlay">
+                    <h4>Equipo Benjamín A</h4>
+                    <span>Temporada 2024/2025</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="cantera">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Prebenjamin" alt="Prebenjamín">
+                <div class="galeria-overlay">
+                    <h4>Equipo Prebenjamín</h4>
+                    <span>Temporada 2024/2025</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="cantera">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Entrenamiento+Cantera" alt="Entrenamiento cantera">
+                <div class="galeria-overlay">
+                    <h4>Entrenamiento de cantera</h4>
+                    <span>Noviembre 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="cantera">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Juvenil" alt="Juvenil">
+                <div class="galeria-overlay">
+                    <h4>Equipo Juvenil</h4>
+                    <span>Temporada 2024/2025</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="cantera">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Cadete" alt="Cadete">
+                <div class="galeria-overlay">
+                    <h4>Equipo Cadete</h4>
+                    <span>Temporada 2024/2025</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁLBUM: EVENTOS -->
+    <section class="seccion">
+        <div class="seccion-titulo">
+            <h3>🎉 Eventos y celebraciones</h3>
+            <p>Momentos especiales del club</p>
+        </div>
+        <div class="grid-galeria">
+            <div class="galeria-item" data-album="eventos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Presentacion+Plantilla" alt="Presentación plantilla">
+                <div class="galeria-overlay">
+                    <h4>Presentación de la plantilla</h4>
+                    <span>Septiembre 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="eventos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Foto+Oficial" alt="Foto oficial">
+                <div class="galeria-overlay">
+                    <h4>Foto oficial del equipo</h4>
+                    <span>Septiembre 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="eventos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Patrocinadores" alt="Acto patrocinadores">
+                <div class="galeria-overlay">
+                    <h4>Acto con patrocinadores</h4>
+                    <span>Octubre 2024</span>
+                </div>
+            </div>
+            <div class="galeria-item" data-album="eventos">
+                <img src="https://placehold.co/600x400/1a7a3e/ffffff?text=Jornada+Puertas+Abiertas" alt="Jornada puertas abiertas">
+                <div class="galeria-overlay">
+                    <h4>Jornada de puertas abiertas</h4>
+                    <span>Octubre 2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LLAMADA A LA ACCIÓN -->
+    <section class="seccion seccion-cta-galeria">
+        <div class="cta-galeria">
+            <h3>¿Tienes fotos del club?</h3>
+            <p>
+                Si has capturado momentos especiales del C.D.F. Torreorgaz y quieres compartirlos 
+                con la familia verde y blanca, envíanoslas por WhatsApp o email.
+            </p>
+            <div class="cta-botones">
+                <a href="https://wa.me/34600111222?text=Hola,%20quiero%20enviar%20fotos%20del%20C.D.F.%20Torreorgaz" 
+                   class="btn btn-primario" target="_blank" rel="noopener">
+                    Enviar por WhatsApp
+                </a>
+                <a href="mailto:cdftorreorgazsala@gmail.com?subject=Fotos para la galería" 
+                   class="btn btn-secundario">
+                    Enviar por Email
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-bloque">
+            <h4>C.D.F. Torreorgaz</h4>
+            <p>
+                Club de fútbol de Torreorgaz (Cáceres), con sus colores verde y blanco, disputando
+                la Primera División Extremeña y apostando por la cantera local.
+            </p>
+        </div>
+        <div class="footer-bloque">
+            <h4>Secciones</h4>
+            <ul>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="partidos.html">Partidos</a></li>
+                <li><a href="cantera.html">Cantera</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+            </ul>
+        </div>
+        <div class="footer-bloque">
+            <h4>Contacto</h4>
+            <p>Municipal Virgen de la Soledad<br>Torreorgaz (Cáceres)</p>
+            <p>Email: cdftorreorgazsala@gmail.com</p>
+            <p>WhatsApp tienda/entradas: +34 600 111 222</p>
+        </div>
+    </div>
+    <div class="footer-copy">
+        &copy; 2025 C.D.F. Torreorgaz. Web no oficial de práctica académica.
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/galeria.js"></script>
+</body>
+</html>

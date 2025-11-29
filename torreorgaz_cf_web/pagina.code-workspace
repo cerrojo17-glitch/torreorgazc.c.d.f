@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../aprendiendo css/aprendo css"
+		},
+		{
+			"path": "../aprendiendo css/flexbox"
+		},
+		{
+			"path": "../aprendiendo css/repaso gry"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "aprendo css"
+	}
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda - C.D.F. Torreorgaz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="header">
+    <div class="header-top">
+        <div class="logo-club">
+            <img src="imagenes/escudo_torreorgaz.jpg.jpeg" alt="Escudo C.D.F. Torreorgaz">
+            <div class="logo-texto">
+                <h1>C.D.F. TORREORGAZ</h1>
+                <span>Web oficial · Primera División Extremeña</span>
+            </div>
+        </div>
+    </div>
+    <nav class="nav">
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="partidos.html">Partidos</a></li>
+            <li><a href="plantilla.html">Plantilla</a></li>
+            <li><a href="historia.html">Historia y Palmarés</a></li>
+            <li><a href="cantera.html">Cantera</a></li>
+            <li><a href="tienda.html" class="activo">Tienda</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main">
+    <section class="seccion">
+        <div class="seccion-titulo">
+            <h3>Tienda oficial</h3>
+            <p>Productos oficiales del C.D.F. Torreorgaz. Pedidos mediante WhatsApp.</p>
+        </div>
+
+        <div class="grid-tienda">
+            <!-- Producto 1: Camiseta -->
+            <article class="producto-card">
+                <div class="producto-imagen">
+                    <img src="imagenes/camiseta_torreorgaz.jpg.png" alt="Camiseta oficial C.D.F. Torreorgaz">
+                </div>
+                <div class="producto-info">
+                    <h4>Camiseta oficial 2025/2026</h4>
+                    <p>Camiseta verde y blanca del C.D.F. Torreorgaz, con patrocinio Grupo Manzano.</p>
+                    <p class="producto-precio">35 €</p>
+                    <p class="producto-tallas">Tallas: S, M, L, XL</p>
+                    <a href="https://wa.me/34600111222?text=Hola,%20quiero%20comprar%20la%20camiseta%20oficial%20del%20C.D.F.%20Torreorgaz.%20Talla:%20"
+                       class="btn btn-whatsapp" target="_blank" rel="noopener">
+                        Pedir por WhatsApp
+                    </a>
+                </div>
+            </article>
+
+            <!-- Producto 2: Bufanda -->
+            <article class="producto-card">
+                <div class="producto-imagen">
+                    <img src="https://placehold.co/300x300/00b050/ffffff?text=Bufanda" alt="Bufanda C.D.F. Torreorgaz">
+                </div>
+                <div class="producto-info">
+                    <h4>Bufanda verde y blanca</h4>
+                    <p>Bufanda oficial del club para animar en el Municipal Virgen de la Soledad.</p>
+                    <p class="producto-precio">12 €</p>
+                    <a href="https://wa.me/34600111222?text=Hola,%20quiero%20comprar%20una%20bufanda%20del%20C.D.F.%20Torreorgaz."
+                       class="btn btn-whatsapp" target="_blank" rel="noopener">
+                        Pedir por WhatsApp
+                    </a>
+                </div>
+            </article>
+
+            <!-- Producto 3: Entrada partido en casa (ejemplo) -->
+            <article class="producto-card">
+                <div class="producto-imagen">
+                    <img src="https://placehold.co/300x300/00843d/ffffff?text=Entrada" alt="Entradas C.D.F. Torreorgaz">
+                </div>
+                <div class="producto-info">
+                    <h4>Entradas próximo partido en casa</h4>
+                    <p>Acceso al próximo partido del C.D.F. Torreorgaz en el Municipal Virgen de la Soledad.</p>
+                    <p class="producto-precio">Entrada general: 5 €</p>
+                    <a href="https://wa.me/34600111222?text=Hola,%20quiero%20comprar%20entradas%20para%20el%20proximo%20partido%20en%20casa%20del%20C.D.F.%20Torreorgaz."
+                       class="btn btn-whatsapp" target="_blank" rel="noopener">
+                        Comprar por WhatsApp
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
